@@ -1,0 +1,75 @@
+.navContainer{
+    display:flex;
+}
+
+.navbar{
+    width: 500px;
+    height: 40px;
+    margin: 20px auto 0;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    padding: 1 rem 2 rem;
+    background: linear-gradient(to right, #83d0f1, #f3f3f3, #83d0f1);
+    border-radius: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    
+}
+
+.App.dark .navbar{
+    background: linear-gradient(to right, #0E2DA9, #C2D0EA, #0E2DA9);
+}
+
+.navbar-links{
+    list-style: none;
+    display: flex;
+    gap: 5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li a {
+    color: #534343;
+    text-decoration: none;
+    font-size: 1 rem;
+    transition: transform 0.3 ease, color 0.3 ease;
+}
+
+.App.dark .navbar-links li a {
+    color: #3E0707;
+}
+
+.navbar-links li a:hover{
+    color: #311004d6;
+    transform: scale(1.2);
+    font-weight: bold;
+}
+
+.App.dark .navbar-links li a:hover {
+    color: #010512b2;
+}
+
+.dark-mode{
+    width: 30px;
+    height: 30px;
+    margin-top:25px;
+    margin-right: 3%;
+    cursor: pointer;
+    position: absolute;
+    right: 3%;
+}
+@media(max-width:600px){
+    .navbar{
+      margin: 10px auto 0;
+       width: 300px; 
+       padding: 0.5rem 1rem;
+    }
+    .navbar-links{
+       gap: 2rem; 
+    }
+    .dark-mode{
+         margin-top:15px;
+        position: static;
+    }
+}

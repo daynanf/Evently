@@ -1,0 +1,18 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff; /* Light mode background */
+  color: #333; /* Default text color */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  gap: 40px;
+}
+
+.App.dark {
+  background: linear-gradient(to bottom, #061A42, #1F1057);
+}
+@media(max-width:600px){
+  .App{
+    gap: 40px;
+  }
+}
